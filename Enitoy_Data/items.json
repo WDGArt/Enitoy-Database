@@ -398,5 +398,13 @@
     "sellPrice": 2500,
     "pocket": 6,
     "description": "A fossilized skull from an ancient Enitoy."
+  },
+  {
+    "name": "Starystone",
+    "pluralName": "Starystones",
+    "buyPrice": 2000,
+    "sellPrice": 1750,
+    "pocket": 1,
+    "description": "A stone that resembles the night sky."
   }
 ]

@@ -198,5 +198,9 @@
   {
     "name": "Winter Coat",
     "effect": "When this Enitoy uses a Cryo technique, it has a 20% chance to raise its Defense by 1 stage."
+  },
+  {
+    "name": "Starstruck",
+    "effect": "Upon entering battle, the user assumes a horoscope form corresponding to its Temperament. This skill can not be copied, replaced, or swapped by ANY means."
   }
 ]

@@ -15695,6 +15695,322 @@
       },
       {
         "kind": "concept",
+        "affinityCount": 1,
+        "color1": "Celestial",
+        "color2": "Ordinary",
+        "name": "Zodisse",
+        "classification": "Star Child",
+        "info": "Zodisse is fascinated by the stars and spends much of its time staring at the night sky. It often becomes so distracted that it trips over its own feet.",
+        "catalogEntries": [
+          {
+            "generation": "Gen 1",
+            "entry": "Zodisse is fascinated by the stars and spends much of its time staring at the night sky. It often becomes so distracted that it trips over its own feet."
+          },
+          {
+            "generation": "Gen 2",
+            "entry": "The patterns stitched onto its body resemble distant constellations. Zodisse believes these patterns hold a greater meaning, though it has yet to discover what that meaning might be."
+          }
+        ],
+        "internalColor": "WHITE",
+        "height": "3'02\"/0.97M",
+        "weight": "75.5Lbs/34.25KG",
+        "genderRatio": 5,
+        "stats": [
+          45,
+          43,
+          43,
+          46,
+          46,
+          40
+        ],
+        "skill": "Premonition",
+        "misprintDefect": "Split Seam",
+        "recruitmentRate": 250,
+        "baseExp": 60,
+        "growthRate": "Medium Growth",
+        "availableTechniques": [
+          "Bite",
+          "Brace",
+          "Burst",
+          "Calm Down",
+          "Cosplay",
+          "Focus",
+          "Leg Stretch",
+          "Psych Up",
+          "Pump Up",
+          "Splash",
+          "Startle",
+          "Tackle",
+          "Trick-or-Treat"
+        ],
+        "levelUpTechniques": [
+          {
+            "name": "Splash",
+            "level": 1
+          },
+          {
+            "name": "Tackle",
+            "level": 1
+          },
+          {
+            "name": "Brace",
+            "level": 3
+          },
+          {
+            "name": "Bite",
+            "level": 5
+          },
+          {
+            "name": "Startle",
+            "level": 6
+          },
+          {
+            "name": "Burst",
+            "level": 8
+          },
+          {
+            "name": "Cosplay",
+            "level": 10
+          },
+          {
+            "name": "Leg Stretch",
+            "level": 10
+          },
+          {
+            "name": "Calm Down",
+            "level": 12
+          },
+          {
+            "name": "Pump Up",
+            "level": 14
+          },
+          {
+            "name": "Focus",
+            "level": 20
+          },
+          {
+            "name": "Psych Up",
+            "level": 24
+          },
+          {
+            "name": "Trick-or-Treat",
+            "level": 28
+          }
+        ],
+        "scrollLearnedTechniques": [
+          "Splash",
+          "Leg Stretch",
+          "Calm Down",
+          "Cosplay",
+          "Psych Up",
+          "Pump Up",
+          "Bite",
+          "Brace",
+          "Burst",
+          "Focus",
+          "Tackle",
+          "Startle",
+          "Trick-or-Treat"
+        ],
+        "drops": [
+          "Sheet of Paper",
+          "Small Gem"
+        ],
+        "modifications": [
+          {
+            "target": "Neuroscope",
+            "targetGeneration": "Gen 1",
+            "method": "Give Item",
+            "parameter": "Starystone"
+          }
+        ],
+        "nameOrigins": [
+          {
+            "part": "Zodi",
+            "word": "Zodiac",
+            "description": "The belt-like region of the celestial sphere approximately eight degrees north and south of the ecliptic which include the apparent path of the sun, moon, and visible planets"
+          },
+          {
+            "part": "isse",
+            "word": "Nisse",
+            "description": "a household and farm spirit from Nordic folklore"
+          }
+        ]
+      },
+      {
+        "kind": "concept",
+        "affinityCount": 1,
+        "color1": "Celestial",
+        "color2": "Ordinary",
+        "name": "Neuroscope",
+        "classification": "Self-Prophetic",
+        "info": "Neuroscope believes the stars reveal everything it needs to know about itself. Ironically, it spends so much time looking upward that it rarely notices what is directly in front of it.",
+        "catalogEntries": [
+          {
+            "generation": "Gen 1",
+            "entry": "Neuroscope believes the stars reveal everything it needs to know about itself. Ironically, it spends so much time looking upward that it rarely notices what is directly in front of it."
+          },
+          {
+            "generation": "Gen 2",
+            "entry": "After consulting the stars, Neuroscope alters its appearance to reflect what it believes is its true identity. Despite its twelve extraordinary transformations, its physical and mental capabilities remain unchanged. Neuroscope refuses to acknowledge this."
+          }
+        ],
+        "internalColor": "WHITE",
+        "height": "5'07\"/1.70M",
+        "weight": "165.8Lbs/75.21KG",
+        "genderRatio": 5,
+        "stats": [
+          88,
+          85,
+          85,
+          90,
+          90,
+          80
+        ],
+        "skill": "Starstruck",
+        "misprintDefect": "Split Seam",
+        "recruitmentRate": 250,
+        "baseExp": 85,
+        "growthRate": "Medium Growth",
+        "availableTechniques": [
+          "Bite",
+          "Brace",
+          "Burst",
+          "Calm Down",
+          "Cosplay",
+          "Disarm",
+          "Focus",
+          "Heat Puff",
+          "Leg Stretch",
+          "Method Act",
+          "Psych Up",
+          "Pump Up",
+          "Rain Call",
+          "Rocky Footing",
+          "Root Whip",
+          "Sandstorm",
+          "Shadow Claw",
+          "Slash",
+          "Spatial Warp",
+          "Spike Trap",
+          "Splash",
+          "Startle",
+          "Tackle",
+          "Thorny Vines",
+          "Trick-or-Treat",
+          "Water Burst",
+          "Wood Double"
+        ],
+        "levelUpTechniques": [
+          {
+            "name": "Method Act",
+            "level": 0
+          },
+          {
+            "name": "Splash",
+            "level": 1
+          },
+          {
+            "name": "Tackle",
+            "level": 1
+          },
+          {
+            "name": "Brace",
+            "level": 3
+          },
+          {
+            "name": "Bite",
+            "level": 5
+          },
+          {
+            "name": "Startle",
+            "level": 6
+          },
+          {
+            "name": "Burst",
+            "level": 8
+          },
+          {
+            "name": "Cosplay",
+            "level": 10
+          },
+          {
+            "name": "Leg Stretch",
+            "level": 10
+          },
+          {
+            "name": "Calm Down",
+            "level": 12
+          },
+          {
+            "name": "Pump Up",
+            "level": 14
+          },
+          {
+            "name": "Focus",
+            "level": 20
+          },
+          {
+            "name": "Psych Up",
+            "level": 24
+          },
+          {
+            "name": "Trick-or-Treat",
+            "level": 28
+          },
+          {
+            "name": "Spatial Warp",
+            "level": 36
+          }
+        ],
+        "scrollLearnedTechniques": [
+          "Rocky Footing",
+          "Rain Call",
+          "Splash",
+          "Water Burst",
+          "Leg Stretch",
+          "Calm Down",
+          "Cosplay",
+          "Method Act",
+          "Psych Up",
+          "Pump Up",
+          "Spatial Warp",
+          "Spike Trap",
+          "Root Whip",
+          "Bite",
+          "Brace",
+          "Burst",
+          "Disarm",
+          "Focus",
+          "Slash",
+          "Tackle",
+          "Thorny Vines",
+          "Wood Double",
+          "Heat Puff",
+          "Shadow Claw",
+          "Startle",
+          "Trick-or-Treat",
+          "Sandstorm"
+        ],
+        "drops": [
+          "Sheet of Paper",
+          "Small Gem"
+        ],
+        "nameOrigins": [
+          {
+            "part": "Neuro",
+            "word": "Neuro",
+            "description": "a combining form (prefix) meaning \"nerve,\" \"nerves,\" or \"nervous system\""
+          },
+          {
+            "part": "roscope",
+            "word": "Horoscope",
+            "description": "The position of the planets and stars at the moment of someone's birth; a diagram of such positions"
+          }
+        ]
+      },
+      {
+        "kind": "concept",
         "affinityCount": 2,
         "color1": "Resin",
         "color2": "Arthro",
@@ -15978,12 +16294,6 @@
             "description": "One of the large bodies of water separating the continents"
           }
         ]
-      },
-      {
-        "kind": "blank"
-      },
-      {
-        "kind": "blank"
       },
       {
         "kind": "blank"

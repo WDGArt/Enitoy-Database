@@ -1722,5 +1722,1253 @@
       "Startle",
       "Trick-or-Treat"
     ]
+  },
+  {
+    "generation": "Gen 1",
+    "enitoy": "Neuroscope",
+    "formName": "Aries",
+    "touched": [
+      "color2",
+      "color3"
+    ],
+    "overrides": {
+      "color2": "Pyro",
+      "color3": "Kinetic"
+    },
+    "levelUpTechniques": [
+      {
+        "name": "Method Act",
+        "level": 0
+      },
+      {
+        "name": "Splash",
+        "level": 1
+      },
+      {
+        "name": "Tackle",
+        "level": 1
+      },
+      {
+        "name": "Brace",
+        "level": 3
+      },
+      {
+        "name": "Bite",
+        "level": 5
+      },
+      {
+        "name": "Startle",
+        "level": 6
+      },
+      {
+        "name": "Burst",
+        "level": 8
+      },
+      {
+        "name": "Cosplay",
+        "level": 10
+      },
+      {
+        "name": "Leg Stretch",
+        "level": 10
+      },
+      {
+        "name": "Calm Down",
+        "level": 12
+      },
+      {
+        "name": "Pump Up",
+        "level": 14
+      },
+      {
+        "name": "Focus",
+        "level": 20
+      },
+      {
+        "name": "Psych Up",
+        "level": 24
+      },
+      {
+        "name": "Trick-or-Treat",
+        "level": 28
+      },
+      {
+        "name": "Spatial Warp",
+        "level": 36
+      }
+    ],
+    "scrollLearnedTechniques": [
+      "Rocky Footing",
+      "Rain Call",
+      "Splash",
+      "Water Burst",
+      "Leg Stretch",
+      "Calm Down",
+      "Cosplay",
+      "Method Act",
+      "Psych Up",
+      "Pump Up",
+      "Spatial Warp",
+      "Spike Trap",
+      "Root Whip",
+      "Bite",
+      "Brace",
+      "Burst",
+      "Disarm",
+      "Focus",
+      "Slash",
+      "Tackle",
+      "Thorny Vines",
+      "Wood Double",
+      "Heat Puff",
+      "Shadow Claw",
+      "Startle",
+      "Trick-or-Treat",
+      "Sandstorm"
+    ]
+  },
+  {
+    "generation": "Gen 1",
+    "enitoy": "Neuroscope",
+    "formName": "Taurus",
+    "touched": [
+      "color2",
+      "color3"
+    ],
+    "overrides": {
+      "color2": "Terra",
+      "color3": "Kinetic"
+    },
+    "levelUpTechniques": [
+      {
+        "name": "Method Act",
+        "level": 0
+      },
+      {
+        "name": "Splash",
+        "level": 1
+      },
+      {
+        "name": "Tackle",
+        "level": 1
+      },
+      {
+        "name": "Brace",
+        "level": 3
+      },
+      {
+        "name": "Bite",
+        "level": 5
+      },
+      {
+        "name": "Startle",
+        "level": 6
+      },
+      {
+        "name": "Burst",
+        "level": 8
+      },
+      {
+        "name": "Cosplay",
+        "level": 10
+      },
+      {
+        "name": "Leg Stretch",
+        "level": 10
+      },
+      {
+        "name": "Calm Down",
+        "level": 12
+      },
+      {
+        "name": "Pump Up",
+        "level": 14
+      },
+      {
+        "name": "Focus",
+        "level": 20
+      },
+      {
+        "name": "Psych Up",
+        "level": 24
+      },
+      {
+        "name": "Trick-or-Treat",
+        "level": 28
+      },
+      {
+        "name": "Spatial Warp",
+        "level": 36
+      }
+    ],
+    "scrollLearnedTechniques": [
+      "Rocky Footing",
+      "Rain Call",
+      "Splash",
+      "Water Burst",
+      "Leg Stretch",
+      "Calm Down",
+      "Cosplay",
+      "Method Act",
+      "Psych Up",
+      "Pump Up",
+      "Spatial Warp",
+      "Spike Trap",
+      "Root Whip",
+      "Bite",
+      "Brace",
+      "Burst",
+      "Disarm",
+      "Focus",
+      "Slash",
+      "Tackle",
+      "Thorny Vines",
+      "Wood Double",
+      "Heat Puff",
+      "Shadow Claw",
+      "Startle",
+      "Trick-or-Treat",
+      "Sandstorm"
+    ]
+  },
+  {
+    "generation": "Gen 1",
+    "enitoy": "Neuroscope",
+    "formName": "Gemini",
+    "touched": [
+      "color2",
+      "color3"
+    ],
+    "overrides": {
+      "color2": "Aero",
+      "color3": "Mental"
+    },
+    "levelUpTechniques": [
+      {
+        "name": "Method Act",
+        "level": 0
+      },
+      {
+        "name": "Splash",
+        "level": 1
+      },
+      {
+        "name": "Tackle",
+        "level": 1
+      },
+      {
+        "name": "Brace",
+        "level": 3
+      },
+      {
+        "name": "Bite",
+        "level": 5
+      },
+      {
+        "name": "Startle",
+        "level": 6
+      },
+      {
+        "name": "Burst",
+        "level": 8
+      },
+      {
+        "name": "Cosplay",
+        "level": 10
+      },
+      {
+        "name": "Leg Stretch",
+        "level": 10
+      },
+      {
+        "name": "Calm Down",
+        "level": 12
+      },
+      {
+        "name": "Pump Up",
+        "level": 14
+      },
+      {
+        "name": "Focus",
+        "level": 20
+      },
+      {
+        "name": "Psych Up",
+        "level": 24
+      },
+      {
+        "name": "Trick-or-Treat",
+        "level": 28
+      },
+      {
+        "name": "Spatial Warp",
+        "level": 36
+      }
+    ],
+    "scrollLearnedTechniques": [
+      "Rocky Footing",
+      "Rain Call",
+      "Splash",
+      "Water Burst",
+      "Leg Stretch",
+      "Calm Down",
+      "Cosplay",
+      "Method Act",
+      "Psych Up",
+      "Pump Up",
+      "Spatial Warp",
+      "Spike Trap",
+      "Root Whip",
+      "Bite",
+      "Brace",
+      "Burst",
+      "Disarm",
+      "Focus",
+      "Slash",
+      "Tackle",
+      "Thorny Vines",
+      "Wood Double",
+      "Heat Puff",
+      "Shadow Claw",
+      "Startle",
+      "Trick-or-Treat",
+      "Sandstorm"
+    ]
+  },
+  {
+    "generation": "Gen 1",
+    "enitoy": "Neuroscope",
+    "formName": "Cancer",
+    "touched": [
+      "color2",
+      "color3"
+    ],
+    "overrides": {
+      "color2": "Hydro",
+      "color3": "Arthro"
+    },
+    "levelUpTechniques": [
+      {
+        "name": "Method Act",
+        "level": 0
+      },
+      {
+        "name": "Splash",
+        "level": 1
+      },
+      {
+        "name": "Tackle",
+        "level": 1
+      },
+      {
+        "name": "Brace",
+        "level": 3
+      },
+      {
+        "name": "Bite",
+        "level": 5
+      },
+      {
+        "name": "Startle",
+        "level": 6
+      },
+      {
+        "name": "Burst",
+        "level": 8
+      },
+      {
+        "name": "Cosplay",
+        "level": 10
+      },
+      {
+        "name": "Leg Stretch",
+        "level": 10
+      },
+      {
+        "name": "Calm Down",
+        "level": 12
+      },
+      {
+        "name": "Pump Up",
+        "level": 14
+      },
+      {
+        "name": "Focus",
+        "level": 20
+      },
+      {
+        "name": "Psych Up",
+        "level": 24
+      },
+      {
+        "name": "Trick-or-Treat",
+        "level": 28
+      },
+      {
+        "name": "Spatial Warp",
+        "level": 36
+      }
+    ],
+    "scrollLearnedTechniques": [
+      "Rocky Footing",
+      "Rain Call",
+      "Splash",
+      "Water Burst",
+      "Leg Stretch",
+      "Calm Down",
+      "Cosplay",
+      "Method Act",
+      "Psych Up",
+      "Pump Up",
+      "Spatial Warp",
+      "Spike Trap",
+      "Root Whip",
+      "Bite",
+      "Brace",
+      "Burst",
+      "Disarm",
+      "Focus",
+      "Slash",
+      "Tackle",
+      "Thorny Vines",
+      "Wood Double",
+      "Heat Puff",
+      "Shadow Claw",
+      "Startle",
+      "Trick-or-Treat",
+      "Sandstorm"
+    ]
+  },
+  {
+    "generation": "Gen 1",
+    "enitoy": "Neuroscope",
+    "formName": "Leo",
+    "touched": [
+      "color2",
+      "color3"
+    ],
+    "overrides": {
+      "color2": "Pyro",
+      "color3": "Nox"
+    },
+    "levelUpTechniques": [
+      {
+        "name": "Method Act",
+        "level": 0
+      },
+      {
+        "name": "Splash",
+        "level": 1
+      },
+      {
+        "name": "Tackle",
+        "level": 1
+      },
+      {
+        "name": "Brace",
+        "level": 3
+      },
+      {
+        "name": "Bite",
+        "level": 5
+      },
+      {
+        "name": "Startle",
+        "level": 6
+      },
+      {
+        "name": "Burst",
+        "level": 8
+      },
+      {
+        "name": "Cosplay",
+        "level": 10
+      },
+      {
+        "name": "Leg Stretch",
+        "level": 10
+      },
+      {
+        "name": "Calm Down",
+        "level": 12
+      },
+      {
+        "name": "Pump Up",
+        "level": 14
+      },
+      {
+        "name": "Focus",
+        "level": 20
+      },
+      {
+        "name": "Psych Up",
+        "level": 24
+      },
+      {
+        "name": "Trick-or-Treat",
+        "level": 28
+      },
+      {
+        "name": "Spatial Warp",
+        "level": 36
+      }
+    ],
+    "scrollLearnedTechniques": [
+      "Rocky Footing",
+      "Rain Call",
+      "Splash",
+      "Water Burst",
+      "Leg Stretch",
+      "Calm Down",
+      "Cosplay",
+      "Method Act",
+      "Psych Up",
+      "Pump Up",
+      "Spatial Warp",
+      "Spike Trap",
+      "Root Whip",
+      "Bite",
+      "Brace",
+      "Burst",
+      "Disarm",
+      "Focus",
+      "Slash",
+      "Tackle",
+      "Thorny Vines",
+      "Wood Double",
+      "Heat Puff",
+      "Shadow Claw",
+      "Startle",
+      "Trick-or-Treat",
+      "Sandstorm"
+    ]
+  },
+  {
+    "generation": "Gen 1",
+    "enitoy": "Neuroscope",
+    "formName": "Virgo",
+    "touched": [
+      "color2",
+      "color3"
+    ],
+    "overrides": {
+      "color2": "Terra",
+      "color3": "Toxic"
+    },
+    "levelUpTechniques": [
+      {
+        "name": "Method Act",
+        "level": 0
+      },
+      {
+        "name": "Splash",
+        "level": 1
+      },
+      {
+        "name": "Tackle",
+        "level": 1
+      },
+      {
+        "name": "Brace",
+        "level": 3
+      },
+      {
+        "name": "Bite",
+        "level": 5
+      },
+      {
+        "name": "Startle",
+        "level": 6
+      },
+      {
+        "name": "Burst",
+        "level": 8
+      },
+      {
+        "name": "Cosplay",
+        "level": 10
+      },
+      {
+        "name": "Leg Stretch",
+        "level": 10
+      },
+      {
+        "name": "Calm Down",
+        "level": 12
+      },
+      {
+        "name": "Pump Up",
+        "level": 14
+      },
+      {
+        "name": "Focus",
+        "level": 20
+      },
+      {
+        "name": "Psych Up",
+        "level": 24
+      },
+      {
+        "name": "Trick-or-Treat",
+        "level": 28
+      },
+      {
+        "name": "Spatial Warp",
+        "level": 36
+      }
+    ],
+    "scrollLearnedTechniques": [
+      "Rocky Footing",
+      "Rain Call",
+      "Splash",
+      "Water Burst",
+      "Leg Stretch",
+      "Calm Down",
+      "Cosplay",
+      "Method Act",
+      "Psych Up",
+      "Pump Up",
+      "Spatial Warp",
+      "Spike Trap",
+      "Root Whip",
+      "Bite",
+      "Brace",
+      "Burst",
+      "Disarm",
+      "Focus",
+      "Slash",
+      "Tackle",
+      "Thorny Vines",
+      "Wood Double",
+      "Heat Puff",
+      "Shadow Claw",
+      "Startle",
+      "Trick-or-Treat",
+      "Sandstorm"
+    ]
+  },
+  {
+    "generation": "Gen 1",
+    "enitoy": "Neuroscope",
+    "formName": "Libra",
+    "touched": [
+      "color2",
+      "color3"
+    ],
+    "overrides": {
+      "color2": "Aero",
+      "color3": "Kinetic"
+    },
+    "levelUpTechniques": [
+      {
+        "name": "Method Act",
+        "level": 0
+      },
+      {
+        "name": "Splash",
+        "level": 1
+      },
+      {
+        "name": "Tackle",
+        "level": 1
+      },
+      {
+        "name": "Brace",
+        "level": 3
+      },
+      {
+        "name": "Bite",
+        "level": 5
+      },
+      {
+        "name": "Startle",
+        "level": 6
+      },
+      {
+        "name": "Burst",
+        "level": 8
+      },
+      {
+        "name": "Cosplay",
+        "level": 10
+      },
+      {
+        "name": "Leg Stretch",
+        "level": 10
+      },
+      {
+        "name": "Calm Down",
+        "level": 12
+      },
+      {
+        "name": "Pump Up",
+        "level": 14
+      },
+      {
+        "name": "Focus",
+        "level": 20
+      },
+      {
+        "name": "Psych Up",
+        "level": 24
+      },
+      {
+        "name": "Trick-or-Treat",
+        "level": 28
+      },
+      {
+        "name": "Spatial Warp",
+        "level": 36
+      }
+    ],
+    "scrollLearnedTechniques": [
+      "Rocky Footing",
+      "Rain Call",
+      "Splash",
+      "Water Burst",
+      "Leg Stretch",
+      "Calm Down",
+      "Cosplay",
+      "Method Act",
+      "Psych Up",
+      "Pump Up",
+      "Spatial Warp",
+      "Spike Trap",
+      "Root Whip",
+      "Bite",
+      "Brace",
+      "Burst",
+      "Disarm",
+      "Focus",
+      "Slash",
+      "Tackle",
+      "Thorny Vines",
+      "Wood Double",
+      "Heat Puff",
+      "Shadow Claw",
+      "Startle",
+      "Trick-or-Treat",
+      "Sandstorm"
+    ]
+  },
+  {
+    "generation": "Gen 1",
+    "enitoy": "Neuroscope",
+    "formName": "Scorpio",
+    "touched": [
+      "color2",
+      "color3"
+    ],
+    "overrides": {
+      "color2": "Hydro",
+      "color3": "Toxic"
+    },
+    "levelUpTechniques": [
+      {
+        "name": "Method Act",
+        "level": 0
+      },
+      {
+        "name": "Splash",
+        "level": 1
+      },
+      {
+        "name": "Tackle",
+        "level": 1
+      },
+      {
+        "name": "Brace",
+        "level": 3
+      },
+      {
+        "name": "Bite",
+        "level": 5
+      },
+      {
+        "name": "Startle",
+        "level": 6
+      },
+      {
+        "name": "Burst",
+        "level": 8
+      },
+      {
+        "name": "Cosplay",
+        "level": 10
+      },
+      {
+        "name": "Leg Stretch",
+        "level": 10
+      },
+      {
+        "name": "Calm Down",
+        "level": 12
+      },
+      {
+        "name": "Pump Up",
+        "level": 14
+      },
+      {
+        "name": "Focus",
+        "level": 20
+      },
+      {
+        "name": "Psych Up",
+        "level": 24
+      },
+      {
+        "name": "Trick-or-Treat",
+        "level": 28
+      },
+      {
+        "name": "Spatial Warp",
+        "level": 36
+      }
+    ],
+    "scrollLearnedTechniques": [
+      "Rocky Footing",
+      "Rain Call",
+      "Splash",
+      "Water Burst",
+      "Leg Stretch",
+      "Calm Down",
+      "Cosplay",
+      "Method Act",
+      "Psych Up",
+      "Pump Up",
+      "Spatial Warp",
+      "Spike Trap",
+      "Root Whip",
+      "Bite",
+      "Brace",
+      "Burst",
+      "Disarm",
+      "Focus",
+      "Slash",
+      "Tackle",
+      "Thorny Vines",
+      "Wood Double",
+      "Heat Puff",
+      "Shadow Claw",
+      "Startle",
+      "Trick-or-Treat",
+      "Sandstorm"
+    ]
+  },
+  {
+    "generation": "Gen 1",
+    "enitoy": "Neuroscope",
+    "formName": "Sagittarius",
+    "touched": [
+      "color2",
+      "color3"
+    ],
+    "overrides": {
+      "color2": "Pyro",
+      "color3": "Aero"
+    },
+    "levelUpTechniques": [
+      {
+        "name": "Method Act",
+        "level": 0
+      },
+      {
+        "name": "Splash",
+        "level": 1
+      },
+      {
+        "name": "Tackle",
+        "level": 1
+      },
+      {
+        "name": "Brace",
+        "level": 3
+      },
+      {
+        "name": "Bite",
+        "level": 5
+      },
+      {
+        "name": "Startle",
+        "level": 6
+      },
+      {
+        "name": "Burst",
+        "level": 8
+      },
+      {
+        "name": "Cosplay",
+        "level": 10
+      },
+      {
+        "name": "Leg Stretch",
+        "level": 10
+      },
+      {
+        "name": "Calm Down",
+        "level": 12
+      },
+      {
+        "name": "Pump Up",
+        "level": 14
+      },
+      {
+        "name": "Focus",
+        "level": 20
+      },
+      {
+        "name": "Psych Up",
+        "level": 24
+      },
+      {
+        "name": "Trick-or-Treat",
+        "level": 28
+      },
+      {
+        "name": "Spatial Warp",
+        "level": 36
+      }
+    ],
+    "scrollLearnedTechniques": [
+      "Rocky Footing",
+      "Rain Call",
+      "Splash",
+      "Water Burst",
+      "Leg Stretch",
+      "Calm Down",
+      "Cosplay",
+      "Method Act",
+      "Psych Up",
+      "Pump Up",
+      "Spatial Warp",
+      "Spike Trap",
+      "Root Whip",
+      "Bite",
+      "Brace",
+      "Burst",
+      "Disarm",
+      "Focus",
+      "Slash",
+      "Tackle",
+      "Thorny Vines",
+      "Wood Double",
+      "Heat Puff",
+      "Shadow Claw",
+      "Startle",
+      "Trick-or-Treat",
+      "Sandstorm"
+    ]
+  },
+  {
+    "generation": "Gen 1",
+    "enitoy": "Neuroscope",
+    "formName": "Capricorn",
+    "touched": [
+      "color2",
+      "color3"
+    ],
+    "overrides": {
+      "color2": "Terra",
+      "color3": "Cryo"
+    },
+    "levelUpTechniques": [
+      {
+        "name": "Method Act",
+        "level": 0
+      },
+      {
+        "name": "Splash",
+        "level": 1
+      },
+      {
+        "name": "Tackle",
+        "level": 1
+      },
+      {
+        "name": "Brace",
+        "level": 3
+      },
+      {
+        "name": "Bite",
+        "level": 5
+      },
+      {
+        "name": "Startle",
+        "level": 6
+      },
+      {
+        "name": "Burst",
+        "level": 8
+      },
+      {
+        "name": "Cosplay",
+        "level": 10
+      },
+      {
+        "name": "Leg Stretch",
+        "level": 10
+      },
+      {
+        "name": "Calm Down",
+        "level": 12
+      },
+      {
+        "name": "Pump Up",
+        "level": 14
+      },
+      {
+        "name": "Focus",
+        "level": 20
+      },
+      {
+        "name": "Psych Up",
+        "level": 24
+      },
+      {
+        "name": "Trick-or-Treat",
+        "level": 28
+      },
+      {
+        "name": "Spatial Warp",
+        "level": 36
+      }
+    ],
+    "scrollLearnedTechniques": [
+      "Rocky Footing",
+      "Rain Call",
+      "Splash",
+      "Water Burst",
+      "Leg Stretch",
+      "Calm Down",
+      "Cosplay",
+      "Method Act",
+      "Psych Up",
+      "Pump Up",
+      "Spatial Warp",
+      "Spike Trap",
+      "Root Whip",
+      "Bite",
+      "Brace",
+      "Burst",
+      "Disarm",
+      "Focus",
+      "Slash",
+      "Tackle",
+      "Thorny Vines",
+      "Wood Double",
+      "Heat Puff",
+      "Shadow Claw",
+      "Startle",
+      "Trick-or-Treat",
+      "Sandstorm"
+    ]
+  },
+  {
+    "generation": "Gen 1",
+    "enitoy": "Neuroscope",
+    "formName": "Aquarius",
+    "touched": [
+      "color2",
+      "color3"
+    ],
+    "overrides": {
+      "color2": "Aero",
+      "color3": "Hydro"
+    },
+    "levelUpTechniques": [
+      {
+        "name": "Method Act",
+        "level": 0
+      },
+      {
+        "name": "Splash",
+        "level": 1
+      },
+      {
+        "name": "Tackle",
+        "level": 1
+      },
+      {
+        "name": "Brace",
+        "level": 3
+      },
+      {
+        "name": "Bite",
+        "level": 5
+      },
+      {
+        "name": "Startle",
+        "level": 6
+      },
+      {
+        "name": "Burst",
+        "level": 8
+      },
+      {
+        "name": "Cosplay",
+        "level": 10
+      },
+      {
+        "name": "Leg Stretch",
+        "level": 10
+      },
+      {
+        "name": "Calm Down",
+        "level": 12
+      },
+      {
+        "name": "Pump Up",
+        "level": 14
+      },
+      {
+        "name": "Focus",
+        "level": 20
+      },
+      {
+        "name": "Psych Up",
+        "level": 24
+      },
+      {
+        "name": "Trick-or-Treat",
+        "level": 28
+      },
+      {
+        "name": "Spatial Warp",
+        "level": 36
+      }
+    ],
+    "scrollLearnedTechniques": [
+      "Rocky Footing",
+      "Rain Call",
+      "Splash",
+      "Water Burst",
+      "Leg Stretch",
+      "Calm Down",
+      "Cosplay",
+      "Method Act",
+      "Psych Up",
+      "Pump Up",
+      "Spatial Warp",
+      "Spike Trap",
+      "Root Whip",
+      "Bite",
+      "Brace",
+      "Burst",
+      "Disarm",
+      "Focus",
+      "Slash",
+      "Tackle",
+      "Thorny Vines",
+      "Wood Double",
+      "Heat Puff",
+      "Shadow Claw",
+      "Startle",
+      "Trick-or-Treat",
+      "Sandstorm"
+    ]
+  },
+  {
+    "generation": "Gen 1",
+    "enitoy": "Neuroscope",
+    "formName": "Pisces",
+    "touched": [
+      "color2",
+      "color3"
+    ],
+    "overrides": {
+      "color2": "Hydro",
+      "color3": "Mental"
+    },
+    "levelUpTechniques": [
+      {
+        "name": "Method Act",
+        "level": 0
+      },
+      {
+        "name": "Splash",
+        "level": 1
+      },
+      {
+        "name": "Tackle",
+        "level": 1
+      },
+      {
+        "name": "Brace",
+        "level": 3
+      },
+      {
+        "name": "Bite",
+        "level": 5
+      },
+      {
+        "name": "Startle",
+        "level": 6
+      },
+      {
+        "name": "Burst",
+        "level": 8
+      },
+      {
+        "name": "Cosplay",
+        "level": 10
+      },
+      {
+        "name": "Leg Stretch",
+        "level": 10
+      },
+      {
+        "name": "Calm Down",
+        "level": 12
+      },
+      {
+        "name": "Pump Up",
+        "level": 14
+      },
+      {
+        "name": "Focus",
+        "level": 20
+      },
+      {
+        "name": "Psych Up",
+        "level": 24
+      },
+      {
+        "name": "Trick-or-Treat",
+        "level": 28
+      },
+      {
+        "name": "Spatial Warp",
+        "level": 36
+      }
+    ],
+    "scrollLearnedTechniques": [
+      "Rocky Footing",
+      "Rain Call",
+      "Splash",
+      "Water Burst",
+      "Leg Stretch",
+      "Calm Down",
+      "Cosplay",
+      "Method Act",
+      "Psych Up",
+      "Pump Up",
+      "Spatial Warp",
+      "Spike Trap",
+      "Root Whip",
+      "Bite",
+      "Brace",
+      "Burst",
+      "Disarm",
+      "Focus",
+      "Slash",
+      "Tackle",
+      "Thorny Vines",
+      "Wood Double",
+      "Heat Puff",
+      "Shadow Claw",
+      "Startle",
+      "Trick-or-Treat",
+      "Sandstorm"
+    ]
   }
 ]
